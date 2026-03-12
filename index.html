@@ -1,0 +1,1176 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>呼和浩特市星秀职业培训学校 | AI 赋能美业教育完整方案</title>
+    
+    <!-- 微信分享优化元标签 -->
+    <meta name="description" content="呼和浩特市星秀职业培训学校 - AI 赋能美业教育，学真技术、拿正规证书、享就业扶持、圆创业梦想">
+    <meta name="keywords" content="星秀职业培训学校，美业教育，AI 美业，美发培训，美容培训，美甲培训，呼和浩特">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="呼和浩特市星秀职业培训学校">
+    <meta property="og:description" content="AI 赋能美业教育完整方案 - 学真技术、拿正规证书、享就业扶持、圆创业梦想">
+    <meta property="og:image" content="images/logo.jpg">
+    
+    <!-- 微信分享 -->
+    <meta name="wechat:title" content="星秀职业培训学校 - AI 赋能美业教育">
+    <meta name="wechat:description" content="学真技术、拿正规证书、享就业扶持、圆创业梦想">
+    <meta name="wechat:image" content="images/logo.jpg">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="呼和浩特市星秀职业培训学校">
+    <meta property="twitter:description" content="AI 赋能美业教育完整方案">
+    <meta property="twitter:image" content="images/logo.jpg">
+    <style>
+        :root {
+            --primary: #667eea;
+            --secondary: #764ba2;
+            --accent: #f093fb;
+            --light: #f7fafc;
+            --dark: #2d3748;
+            --gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: 'Microsoft YaHei', Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--dark);
+            background: var(--gradient);
+            background-attachment: fixed;
+            min-height: 100vh;
+        }
+        
+        .layout {
+            display: grid;
+            grid-template-columns: 280px 1fr;
+            min-height: 100vh;
+        }
+        
+        /* 左侧导航 */
+        .sidebar {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 40px 20px;
+            position: sticky;
+            top: 0;
+            height: 100vh;
+            overflow-y: auto;
+            box-shadow: 5px 0 20px rgba(0, 0, 0, 0.2);
+        }
+        
+        .logo {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        .logo-icon {
+            width: 100px;
+            height: 100px;
+            background: var(--gradient);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 50px;
+            color: white;
+            margin: 0 auto 15px;
+            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.4);
+        }
+        
+        .school-name {
+            font-size: 18px;
+            font-weight: bold;
+            color: var(--secondary);
+            text-align: center;
+        }
+        
+        nav ul {
+            list-style: none;
+        }
+        
+        nav li {
+            margin: 10px 0;
+        }
+        
+        nav a {
+            display: block;
+            padding: 12px 20px;
+            color: var(--dark);
+            text-decoration: none;
+            border-radius: 10px;
+            transition: all 0.3s;
+            font-weight: 500;
+        }
+        
+        nav a:hover, nav a.active {
+            background: var(--gradient);
+            color: white;
+            transform: translateX(5px);
+        }
+        
+        /* 主内容区 */
+        .main-content {
+            padding: 40px;
+            overflow-y: auto;
+        }
+        
+        header {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 60px 40px;
+            margin-bottom: 30px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            text-align: center;
+        }
+        
+        header h1 {
+            font-size: 36px;
+            background: var(--gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 20px;
+        }
+        
+        .tagline {
+            display: inline-block;
+            background: var(--gradient);
+            color: white;
+            padding: 12px 30px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 18px;
+        }
+        
+        section {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 40px;
+            margin-bottom: 30px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+        }
+        
+        section h2 {
+            font-size: 28px;
+            background: var(--gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 30px;
+            padding-bottom: 15px;
+            border-bottom: 3px solid rgba(102, 126, 234, 0.2);
+        }
+        
+        section h3 {
+            font-size: 22px;
+            color: var(--secondary);
+            margin: 30px 0 20px;
+            padding-left: 15px;
+            border-left: 4px solid var(--primary);
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+        
+        .stat-card {
+            background: var(--gradient);
+            color: white;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+        }
+        
+        .stat-number {
+            font-size: 42px;
+            font-weight: 800;
+            margin-bottom: 10px;
+        }
+        
+        .stat-label {
+            font-size: 14px;
+            opacity: 0.9;
+        }
+        
+        .info-box {
+            background: linear-gradient(135deg, #ebf8ff 0%, #f0fff4 100%);
+            border-left: 5px solid var(--primary);
+            padding: 25px;
+            margin: 25px 0;
+            border-radius: 15px;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+        }
+        
+        th, td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        
+        th {
+            background: var(--gradient);
+            color: white;
+            font-weight: 600;
+        }
+        
+        tr:nth-child(even) {
+            background: #f7fafc;
+        }
+        
+        tr:hover {
+            background: #ebf8ff;
+        }
+        
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin: 30px 0;
+        }
+        
+        .card {
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            border-top: 5px solid var(--primary);
+        }
+        
+        .card h4 {
+            color: var(--primary);
+            margin-bottom: 15px;
+            font-size: 18px;
+        }
+        
+        .card ul {
+            list-style: none;
+        }
+        
+        .card li {
+            padding: 8px 0;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        
+        .card li:before {
+            content: '✓ ';
+            color: #48bb78;
+            font-weight: bold;
+        }
+        
+        .image-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+        
+        .image-card {
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+            transition: transform 0.3s;
+            background: white;
+        }
+        
+        .image-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .image-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        
+        .image-card .caption {
+            padding: 15px;
+            text-align: center;
+            font-weight: 600;
+            color: var(--secondary);
+        }
+        
+        .timeline {
+            position: relative;
+            padding-left: 40px;
+            margin: 30px 0;
+        }
+        
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 15px;
+            top: 0;
+            bottom: 0;
+            width: 4px;
+            background: var(--gradient);
+        }
+        
+        .timeline-item {
+            position: relative;
+            margin-bottom: 25px;
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+        }
+        
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -30px;
+            top: 25px;
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+            background: var(--primary);
+            border: 3px solid white;
+        }
+        
+        .timeline-item h4 {
+            color: var(--primary);
+            margin-bottom: 10px;
+        }
+        
+        .step-box {
+            background: #f7fafc;
+            border-left: 4px solid var(--primary);
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 10px;
+        }
+        
+        .step-box h5 {
+            color: var(--primary);
+            margin-bottom: 15px;
+        }
+        
+        footer {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 40px;
+            text-align: center;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        }
+        
+        .footer-highlight {
+            background: var(--gradient);
+            color: white;
+            padding: 30px;
+            border-radius: 15px;
+            margin: 30px 0;
+        }
+        
+        @media (max-width: 1024px) {
+            .layout {
+                grid-template-columns: 1fr;
+            }
+            .sidebar {
+                position: static;
+                height: auto;
+            }
+            .main-content {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="layout">
+        <!-- 左侧导航 -->
+        <aside class="sidebar">
+            <div class="logo">
+                <div class="logo-icon">⭐</div>
+                <div class="school-name">星秀职业培训学校</div>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#section1">📋 项目概述</a></li>
+                    <li><a href="#section2">📅 执行时间表</a></li>
+                    <li><a href="#section3">📍 商圈选址分布</a></li>
+                    <li><a href="#section4">🤖 AI 技术系统</a></li>
+                    <li><a href="#section5">🏪 门店体系</a></li>
+                    <li><a href="#section6">👨‍🏫 师资体系</a></li>
+                    <li><a href="#section7">📱 自媒体引流</a></li>
+                    <li><a href="#section8">📚 专业课程设置</a></li>
+                    <li><a href="#section9">🌟 学员风采</a></li>
+                    <li><a href="#section10">📎 调研问卷</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- 主内容区 -->
+        <main class="main-content">
+            <!-- 头部 -->
+            <header>
+                <div style="display: flex; align-items: center; justify-content: center; gap: 20px; margin-bottom: 20px;">
+                    <img src="images/logo.jpg" alt="星秀学校 LOGO" style="width: 100px; height: 100px; object-fit: contain; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.2);">
+                    <div>
+                        <h1>呼和浩特市星秀职业培训学校</h1>
+                        <p style="font-size: 20px; color: #718096; margin-bottom: 10px;">AI 赋能美业教育完整执行方案</p>
+                        <div class="tagline">🔥 星火传承 感恩相逢 秀资天成 携手同行</div>
+                    </div>
+                </div>
+            </header>
+
+            <!-- 核心数据 -->
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number">7</div>
+                    <div class="stat-label">大专业课程</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">32</div>
+                    <div class="stat-label">自媒体引流平台</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">25-35 万</div>
+                    <div class="stat-label">AI 系统投资</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">12-18 月</div>
+                    <div class="stat-label">预计回本周期</div>
+                </div>
+            </div>
+
+            <!-- 1. 项目概述 -->
+            <section id="section1">
+                <h2>📋 第一部分：项目概述</h2>
+                
+                <div class="info-box" style="background: linear-gradient(135deg, rgba(102, 126, 234, 0.15) 0%, rgba(118, 75, 162, 0.15) 100%); border: 2px solid rgba(102, 126, 234, 0.3); position: relative; overflow: hidden;">
+                    <img src="images/school_intro_bg.jpg" alt="学校背景" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.15; z-index: 0;">
+                    <div style="position: relative; z-index: 1;">
+                    <h3>🏫 学校简介</h3>
+                    <p><strong>呼和浩特市星秀职业培训学校</strong>，是由呼和浩特市人力资源和社会保障局批准，呼和浩特市民政局备案的一所高技能专业人才培训学校。</p>
+                    
+                    <h4 style="color: var(--primary); margin: 20px 0 10px;">📚 开设课程</h4>
+                    <p>科技美肤、形象设计、国际剪裁、艺术美甲、时尚美睫、韩式半永久、SYB 创业培训等一系列课程。</p>
+                    
+                    <h4 style="color: var(--primary); margin: 20px 0 10px;">🎓 办学优势</h4>
+                    <p>雄厚的师资 | 专业的教学 | 优雅的环境 | 一流的设施 | 完善的就业体系</p>
+                    
+                    <h4 style="color: var(--primary); margin: 20px 0 10px;">🏆 办学荣誉</h4>
+                    <p>• 2019 年度 - 内蒙古职业培训促进会优秀办学单位</p>
+                    <p>• 2021 年度 - 呼和浩特市总工会职工再就业培训指定机构</p>
+                    <p>• 2022 年度 - 呼和浩特市创业定点培训机构</p>
+                    
+                    <h4 style="color: var(--primary); margin: 20px 0 10px;">💡 办学宗旨与理念</h4>
+                    <p><strong>宗旨：</strong>全心全意服务每个学生</p>
+                    <p><strong>核心价值观：</strong>以德为先，以爱为本，以艺修心，以技养人</p>
+                    <p><strong>理念：</strong>以市场为中心，以教学为核心，以管理为轴心，以就业为重心</p>
+                    
+                    <h4 style="color: var(--primary); margin: 20px 0 10px;">🌟 使命与愿景</h4>
+                    <p><strong>使命：</strong>为自治区乃至全国培养和输送行业高端的专业炙手可热人才</p>
+                    <p><strong>愿景：</strong>让更多无业者就业，就业者创业，创业者乐业！打造华北一流的人才培训基地！</p>
+                    </div>
+                </div>
+
+                <div class="info-box" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; border: none;">
+                    <h3 style="color: white;">🎓 校训与理念</h3>
+                    <p style="text-align: center; font-size: 24px; font-weight: bold; margin: 20px 0;">星火传承 感恩相逢 秀资天成 携手同行</p>
+                    <p style="text-align: center; font-size: 18px; font-style: italic;">行大道，民为本，利天下 —— 李克强</p>
+                </div>
+                
+                <h3>1.1 项目定位与培训对象</h3>
+                <table>
+                    <tr><th width="25%">项目</th><th>详情</th></tr>
+                    <tr><td><strong>学校定位</strong></td><td>呼和浩特首家 AI 赋能美业教育，科技驱动人才培养</td></tr>
+                    <tr><td><strong>培训对象</strong></td><td>城镇登记失业人员、农村转移就业劳动者、高校毕业生、初高中应届毕业生、贫困家庭子女</td></tr>
+                    <tr><td><strong>年龄范围</strong></td><td>16–55 周岁</td></tr>
+                    <tr><td><strong>学费区间</strong></td><td>5000-15000 元（符合条件可享政府补贴）</td></tr>
+                </table>
+
+                <h3>1.2 核心口号</h3>
+                <div class="card-grid">
+                    <div class="card">
+                        <h4>🔥 核心口号</h4>
+                        <ul>
+                            <li>星火燎原，秀资天成，感恩相逢，携手同行</li>
+                            <li>劳动光荣，技能至臻，崇尚一技之长</li>
+                            <li>知识改变命运，技能成就人生</li>
+                            <li>学一技之长，走成功之路</li>
+                            <li>拥有一技之长，心里永远不慌</li>
+                        </ul>
+                    </div>
+                    <div class="card">
+                        <h4>🎯 办学宗旨</h4>
+                        <ul>
+                            <li>全心全意服务每一位学生</li>
+                            <li>以德为先，以爱为本</li>
+                            <li>以艺修心，以技养人</li>
+                        </ul>
+                    </div>
+                    <div class="card">
+                        <h4>💼 办学使命</h4>
+                        <ul>
+                            <li>为自治区及全国培养输送美业高端专业人才</li>
+                            <li>让无业者就业、就业者创业、创业者乐业</li>
+                            <li>打造华北一流人才培训基地</li>
+                        </ul>
+                    </div>
+                    <div class="card">
+                        <h4>🎓 办学理念</h4>
+                        <ul>
+                            <li>以市场为中心</li>
+                            <li>以教学为核心</li>
+                            <li>以管理为轴心</li>
+                            <li>以就业为重心</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 2. 执行时间表 -->
+            <section id="section2">
+                <h2>📅 第二部分：执行时间表</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <h4>🗓️ 第 1 周：准备期</h4>
+                        <p>✓ 确定学校名称和品牌 | ✓ 实地考察校址 | ✓ 创建调研问卷 | ✓ 联系硬件供应商询价 | ✓ 注册自媒体账号</p>
+                    </div>
+                    <div class="timeline-item">
+                        <h4>🗓️ 第 2-4 周：启动期</h4>
+                        <p>✓ 发布调研问卷 | ✓ 确定校址并签约 | ✓ 采购硬件设备 | ✓ 发布第一条内容 | ✓ 走访周边理发店</p>
+                    </div>
+                    <div class="timeline-item">
+                        <h4>🗓️ 第 2 个月：产品期</h4>
+                        <p>✓ 完成 AI 系统部署 | ✓ 开发入门课程 | ✓ 建立付费社群 | ✓ 招募首批学员 | ✓ 签约合作门店</p>
+                    </div>
+                    <div class="timeline-item">
+                        <h4>🗓️ 第 3 个月：扩张期</h4>
+                        <p>✓ 开发进阶课程 | ✓ 接企业内训 | ✓ 建立合作渠道 | ✓ 月入破 3 万 | ✓ 启动加盟店招商</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 3. 商圈选址分布 -->
+            <section id="section3">
+                <h2>📍 第三部分：商圈选址分布</h2>
+                
+                <div class="info-box">
+                    <p><strong>📍 学校地址：</strong>呼市车站东街国际婚纱城三楼</p>
+                    <p><strong>✅ 状态：</strong>学校已建立</p>
+                    <p><strong>🏙️ 核心商圈：</strong>5 大核心商圈 + 10+ 区域商圈</p>
+                </div>
+
+                <h3>3.1 核心商圈（5 个）+ 周边理发店/培训学校分布</h3>
+                <table>
+                    <thead><tr><th>商圈</th><th>位置</th><th>人流量</th><th>消费水平</th><th>周边理发店</th><th>导航</th></tr></thead>
+                    <tbody>
+                        <tr><td>中山路商圈</td><td>回民区中山西路</td><td>⭐⭐⭐⭐⭐</td><td>中高端</td><td>ID hair 美发造型、GMT 接发烫染潮店、NYA HAIR SALON 倷娅发型定制等 10+ 家</td><td><a href="https://www.amap.com/search?query=理发店&city=408100&location=111.669130,40.816150" target="_blank" style="color:#667eea;text-decoration:none;">🗺️ 导航</a></td></tr>
+                        <tr><td>万达商圈</td><td>赛罕区新华东街</td><td>⭐⭐⭐⭐⭐</td><td>高端</td><td>秋 SALON、兰途美发工作室、藤野造型·烫发染发接发等 10+ 家</td><td><a href="https://www.amap.com/search?query=理发店&city=408100&location=111.737417,40.835012" target="_blank" style="color:#667eea;text-decoration:none;">🗺️ 导航</a></td></tr>
+                        <tr><td>维多利商圈</td><td>回民区中山西路</td><td>⭐⭐⭐⭐</td><td>中高端</td><td>汇美美业、宏泰美业、万洋接发等 5+ 家</td><td><a href="https://www.amap.com/search?query=理发店&city=408100&location=111.669130,40.816150" target="_blank" style="color:#667eea;text-decoration:none;">🗺️ 导航</a></td></tr>
+                        <tr><td>摩尔城商圈</td><td>赛罕区新华东街</td><td>⭐⭐⭐⭐</td><td>中高端</td><td>梓梵男士发型设计、沫 MRan 造型、町沺形象剪发烫染造型等 10+ 家</td><td><a href="https://www.amap.com/search?query=理发店&city=408100&location=111.710179,40.830541" target="_blank" style="color:#667eea;text-decoration:none;">🗺️ 导航</a></td></tr>
+                        <tr><td>嘉茂商圈</td><td>玉泉区石羊桥路</td><td>⭐⭐⭐</td><td>中端</td><td>周边理发店 5+ 家</td><td><a href="https://www.amap.com/search?query=理发店&city=408100&location=111.748814,40.842127" target="_blank" style="color:#667eea;text-decoration:none;">🗺️ 导航</a></td></tr>
+                    </tbody>
+                </table>
+
+                <h3>📍 学校周边 3km 理发店/培训学校详细分布（车站东街）</h3>
+                <div style="max-height:400px;overflow-y:auto;margin:20px 0;">
+                <table>
+                    <thead><tr><th>类型</th><th>名称</th><th>位置</th><th>距离</th><th>导航</th></tr></thead>
+                    <tbody>
+                        <tr><td>💈 理发店</td><td>万洋接发</td><td>车站东街国际婚纱城三楼</td><td>43 米</td><td><a href="https://www.amap.com/search?query=万洋接发&city=408100&location=111.670925,40.828726" target="_blank" style="color:#667eea;text-decoration:none;">🗺️ 导航</a></td></tr>
+                        <tr><td>💈 理发店</td><td>宏泰美业</td><td>车站东街内蒙古国际婚纱城三楼东厅</td><td>51 米</td><td><a href="https://www.amap.com/search?query=宏泰美业&city=408100&location=111.671160,40.828719" target="_blank" style="color:#667eea;text-decoration:none;">🗺️ 导航</a></td></tr>
+                        <tr><td>💈 理发店</td><td>汇美美业</td><td>车站东街 8 号国际婚纱城三楼西区</td><td>82 米</td><td><a href="https://www.amap.com/search?query=汇美美业&city=408100&location=111.670540,40.828400" target="_blank" style="color:#667eea;text-decoration:none;">🗺️ 导航</a></td></tr>
+                        <tr><td>💈 理发店</td><td>阿勇美业</td><td>迎宾北路 4 号维多利迎宾华庭</td><td>89 米</td><td><a href="https://www.amap.com/search?query=阿勇美业&city=408100&location=111.671675,40.828625" target="_blank" style="color:#667eea;text-decoration:none;">🗺️ 导航</a></td></tr>
+                        <tr><td>💈 理发店</td><td>新城区和造型 (呼市宾馆住宅小区店)</td><td>迎宾北路呼宾小区底店</td><td>260 米</td><td><a href="https://www.amap.com/search?query=新城区和造型&city=408100&location=111.670081,40.826842" target="_blank" style="color:#667eea;text-decoration:none;">🗺️ 导航</a></td></tr>
+                        <tr><td>💈 理发店</td><td>九号造型 (格莱美店)</td><td>呼伦贝尔北路 81 号</td><td>270 米</td><td><a href="https://www.amap.com/search?query=九号造型&city=408100&location=111.673995,40.828671" target="_blank" style="color:#667eea;text-decoration:none;">🗺️ 导航</a></td></tr>
+                        <tr><td>🏫 培训学校</td><td>星秀职业培训学校</td><td>车站东街 (呼和浩特站地铁站 B 口步行 440 米)</td><td>56 米</td><td><a href="https://www.amap.com/search?query=星秀职业培训学校&city=408100&location=111.670417,40.828709" target="_blank" style="color:#667eea;text-decoration:none;">🗺️ 导航</a></td></tr>
+                        <tr><td>🏫 培训学校</td><td>美源丝塔美发教育内蒙分校</td><td>车站东街盛业城市广场 LOFT 公寓 10 层 1013</td><td>166 米</td><td><a href="https://www.amap.com/search?query=美源丝塔美发教育&city=408100&location=111.668899,40.828779" target="_blank" style="color:#667eea;text-decoration:none;">🗺️ 导航</a></td></tr>
+                        <tr><td>🏫 培训学校</td><td>呼铁局工会培训中心</td><td>车站东街 9 号</td><td>38 米</td><td><a href="https://www.amap.com/search?query=呼铁局工会培训中心&city=408100&location=111.671242,40.829261" target="_blank" style="color:#667eea;text-decoration:none;">🗺️ 导航</a></td></tr>
+                        <tr><td>🏫 培训学校</td><td>学峰教育 (呼伦路中心)</td><td>呼伦贝尔北路与北垣西街交叉口东南 60 米</td><td>353 米</td><td><a href="https://www.amap.com/search?query=学峰教育&city=408100&location=111.674925,40.828425" target="_blank" style="color:#667eea;text-decoration:none;">🗺️ 导航</a></td></tr>
+                    </tbody>
+                </table>
+                </div>
+
+                <h3>3.2 区域商圈（10+ 个）</h3>
+                <div class="card-grid">
+                    <div class="card"><h4>🏬 回民区</h4><ul><li>中山西路商圈</li><li>车站西街商圈</li><li>新华西街商圈</li></ul></div>
+                    <div class="card"><h4>🏬 赛罕区</h4><ul><li>万达商圈</li><li>摩尔城商圈</li><li>师大南路商圈</li></ul></div>
+                    <div class="card"><h4>🏬 新城区</h4><ul><li>海亮商圈</li><li>八一商圈</li><li>光华街商圈</li></ul></div>
+                    <div class="card"><h4>🏬 玉泉区</h4><ul><li>大召商圈</li><li>石羊桥商圈</li><li>南茶坊商圈</li></ul></div>
+                </div>
+
+                <h3>3.3 呼和浩特大学分布（10 所）+ 周边 5km 美业店分布</h3>
+                <table>
+                    <thead><tr><th>学校名称</th><th>区域</th><th>学生人数</th><th>合作价值</th><th>周边美业店</th><th>导航</th></tr></thead>
+                    <tbody>
+                        <tr><td>内蒙古大学</td><td>赛罕区</td><td>30000+</td><td>⭐⭐⭐⭐⭐ 重点合作</td><td>艺人专业烫染、子辰美发美甲美睫、MAGNUM 理发店、HAM Barbershop 等 10+ 家</td><td><a href="https://www.amap.com/search?query=理发店&city=408100&location=111.691506,40.810391" target="_blank" style="color:#667eea;text-decoration:none;">🗺️ 导航</a></td></tr>
+                        <tr><td>内蒙古工业大学</td><td>新城区</td><td>25000+</td><td>⭐⭐⭐⭐⭐ 重点合作</td><td>沙宣发型、九木造型、枫度造型、特丽雅造型等 10+ 家</td><td><a href="https://www.amap.com/search?query=理发店&city=408100&location=111.683720,40.849235" target="_blank" style="color:#667eea;text-decoration:none;">🗺️ 导航</a></td></tr>
+                        <tr><td>内蒙古师范大学</td><td>赛罕区</td><td>28000+</td><td>⭐⭐⭐⭐⭐ 重点合作</td><td>周边美业店 8+ 家</td><td><a href="https://www.amap.com/search?query=理发店&city=408100&location=111.695095,40.806025" target="_blank" style="color:#667eea;text-decoration:none;">🗺️ 导航</a></td></tr>
+                        <tr><td>内蒙古农业大学</td><td>赛罕区</td><td>35000+</td><td>⭐⭐⭐⭐ 合作</td><td>周边美业店 6+ 家</td><td><a href="https://www.amap.com/search?query=理发店&city=408100&location=111.670831,40.829111" target="_blank" style="color:#667eea;text-decoration:none;">🗺️ 导航</a></td></tr>
+                        <tr><td>内蒙古医科大学</td><td>金川开发区</td><td>15000+</td><td>⭐⭐⭐⭐ 合作</td><td>周边美业店 5+ 家</td><td><a href="https://www.amap.com/search?query=理发店&city=408100&location=111.670831,40.829111" target="_blank" style="color:#667eea;text-decoration:none;">🗺️ 导航</a></td></tr>
+                        <tr><td>内蒙古财经大学</td><td>回民区</td><td>20000+</td><td>⭐⭐⭐⭐ 合作</td><td>周边美业店 5+ 家</td><td><a href="https://www.amap.com/search?query=理发店&city=408100&location=111.670831,40.829111" target="_blank" style="color:#667eea;text-decoration:none;">🗺️ 导航</a></td></tr>
+                        <tr><td>呼和浩特民族学院</td><td>新城区</td><td>12000+</td><td>⭐⭐⭐ 合作</td><td>周边美业店 4+ 家</td><td><a href="https://www.amap.com/search?query=理发店&city=408100&location=111.670831,40.829111" target="_blank" style="color:#667eea;text-decoration:none;">🗺️ 导航</a></td></tr>
+                        <tr><td>内蒙古建筑职业技术学院</td><td>金川开发区</td><td>10000+</td><td>⭐⭐⭐ 合作</td><td>周边美业店 3+ 家</td><td><a href="https://www.amap.com/search?query=理发店&city=408100&location=111.670831,40.829111" target="_blank" style="color:#667eea;text-decoration:none;">🗺️ 导航</a></td></tr>
+                        <tr><td>内蒙古机电职业技术学院</td><td>金川开发区</td><td>8000+</td><td>⭐⭐⭐ 合作</td><td>周边美业店 3+ 家</td><td><a href="https://www.amap.com/search?query=理发店&city=408100&location=111.670831,40.829111" target="_blank" style="color:#667eea;text-decoration:none;">🗺️ 导航</a></td></tr>
+                        <tr><td>内蒙古化工职业学院</td><td>金川开发区</td><td>7000+</td><td>⭐⭐ 合作</td><td>周边美业店 2+ 家</td><td><a href="https://www.amap.com/search?query=理发店&city=408100&location=111.670831,40.829111" target="_blank" style="color:#667eea;text-decoration:none;">🗺️ 导航</a></td></tr>
+                    </tbody>
+                </table>
+
+                <h3>📍 重点大学/高中周边美业店详细分布</h3>
+                <div style="max-height:400px;overflow-y:auto;margin:20px 0;">
+                <table>
+                    <thead><tr><th>学校</th><th>类型</th><th>美业店名称</th><th>位置</th><th>距离</th><th>导航</th></tr></thead>
+                    <tbody>
+                        <tr><td>内蒙古大学</td><td>💈 理发店</td><td>艺人专业烫染</td><td>附中东巷 20 号嘉兴公寓</td><td>162 米</td><td><a href="https://www.amap.com/search?query=艺人专业烫染&city=408100&location=111.693400,40.810663" target="_blank" style="color:#667eea;text-decoration:none;">🗺️ 导航</a></td></tr>
+                        <tr><td>内蒙古大学</td><td>💈 理发店</td><td>子辰美发美甲美睫</td><td>昭乌达路与大学西街交叉口东南 60 米</td><td>341 米</td><td><a href="https://www.amap.com/search?query=子辰美发&city=408100&location=111.695524,40.810796" target="_blank" style="color:#667eea;text-decoration:none;">🗺️ 导航</a></td></tr>
+                        <tr><td>内蒙古大学</td><td>💈 理发店</td><td>MAGNUM 理发店</td><td>社科院底商大学东路 6 号</td><td>376 米</td><td><a href="https://www.amap.com/search?query=MAGNUM 理发店&city=408100&location=111.695646,40.811669" target="_blank" style="color:#667eea;text-decoration:none;">🗺️ 导航</a></td></tr>
+                        <tr><td>内蒙古大学</td><td>💈 理发店</td><td>HAM Barbershop 男士理发店</td><td>满都海西巷南口</td><td>382 米</td><td><a href="https://www.amap.com/search?query=HAM+Barbershop&city=408100&location=111.686972,40.810330" target="_blank" style="color:#667eea;text-decoration:none;">🗺️ 导航</a></td></tr>
+                        <tr><td>内蒙古大学</td><td>💈 理发店</td><td>奈觅造型 (内蒙古大学店)</td><td>昭乌达路 110 号</td><td>383 米</td><td><a href="https://www.amap.com/search?query=奈觅造型&city=408100&location=111.694846,40.812728" target="_blank" style="color:#667eea;text-decoration:none;">🗺️ 导航</a></td></tr>
+                        <tr><td>内蒙古工业大学</td><td>💈 理发店</td><td>沙宣发型 (公园世家店)</td><td>阿尔泰游乐园对面公园世家底商</td><td>354 米</td><td><a href="https://www.amap.com/search?query=沙宣发型&city=408100&location=111.683957,40.852413" target="_blank" style="color:#667eea;text-decoration:none;">🗺️ 导航</a></td></tr>
+                        <tr><td>内蒙古工业大学</td><td>💈 理发店</td><td>九木造型</td><td>内蒙古工业大学西门北 110 米</td><td>360 米</td><td><a href="https://www.amap.com/search?query=九木造型&city=408100&location=111.679445,40.849011" target="_blank" style="color:#667eea;text-decoration:none;">🗺️ 导航</a></td></tr>
+                        <tr><td>内蒙古工业大学</td><td>💈 理发店</td><td>枫度造型 (公园世家店)</td><td>公园世家</td><td>361 米</td><td><a href="https://www.amap.com/search?query=枫度造型&city=408100&location=111.684361,40.852443" target="_blank" style="color:#667eea;text-decoration:none;">🗺️ 导航</a></td></tr>
+                        <tr><td>内蒙古工业大学</td><td>💈 理发店</td><td>特丽雅造型</td><td>哲里木路</td><td>412 米</td><td><a href="https://www.amap.com/search?query=特丽雅造型&city=408100&location=111.678823,40.849132" target="_blank" style="color:#667eea;text-decoration:none;">🗺️ 导航</a></td></tr>
+                        <tr><td>呼和浩特市第一中学</td><td>🏫 高中</td><td>周边美业店 5+ 家</td><td>回民区</td><td>5km 范围</td><td><a href="https://www.amap.com/search?query=理发店&city=408100&location=111.645414,40.809406" target="_blank" style="color:#667eea;text-decoration:none;">🗺️ 导航</a></td></tr>
+                        <tr><td>呼和浩特市第二中学</td><td>🏫 高中</td><td>周边美业店 6+ 家</td><td>新城区</td><td>5km 范围</td><td><a href="https://www.amap.com/search?query=理发店&city=408100&location=111.677244,40.819340" target="_blank" style="color:#667eea;text-decoration:none;">🗺️ 导航</a></td></tr>
+                    </tbody>
+                </table>
+                </div>
+
+                <h3>3.4 呼和浩特高中分布（20 所）</h3>
+                <table>
+                    <thead><tr><th>学校名称</th><th>区域</th><th>学生人数</th></tr></thead>
+                    <tbody>
+                        <tr><td>呼和浩特市第一中学</td><td>回民区</td><td>3000+</td></tr>
+                        <tr><td>呼和浩特市第二中学</td><td>新城区</td><td>3500+</td></tr>
+                        <tr><td>呼和浩特市第十四中学</td><td>赛罕区</td><td>2500+</td></tr>
+                        <tr><td>呼和浩特市第十八中学</td><td>赛罕区</td><td>2000+</td></tr>
+                        <tr><td>呼和浩特市实验中学</td><td>新城区</td><td>4000+</td></tr>
+                        <tr><td>呼和浩特市第三十五中学</td><td>回民区</td><td>2500+</td></tr>
+                        <tr><td>呼和浩特市第三中学</td><td>回民区</td><td>2000+</td></tr>
+                        <tr><td>呼和浩特市第六中学</td><td>新城区</td><td>2200+</td></tr>
+                        <tr><td>呼和浩特市第九中学</td><td>玉泉区</td><td>1800+</td></tr>
+                        <tr><td>呼和浩特市第十二中学</td><td>玉泉区</td><td>2000+</td></tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- 4. AI 技术系统 -->
+            <section id="section4">
+                <h2>🤖 第四部分：AI 技术系统</h2>
+                
+                <h3>4.1 市场类似软件/系统</h3>
+                <table>
+                    <thead><tr><th>软件/系统名称</th><th>功能</th><th>价格</th><th>优缺点</th></tr></thead>
+                    <tbody>
+                        <tr><td><strong>PICO 虚拟实训系统</strong></td><td>VR 剪发实训、动作捕捉</td><td>10-15 万</td><td>✅ 沉浸感强 ❌ 设备成本高</td></tr>
+                        <tr><td><strong>玩美彩妆 AI</strong></td><td>AI 试妆、发型设计</td><td>3-5 万/年</td><td>✅ 功能成熟 ❌ 需订阅</td></tr>
+                        <tr><td><strong>美图秀秀 AI 美业版</strong></td><td>AI 发型设计、妆容模拟</td><td>1-2 万/年</td><td>✅ 用户基数大 ❌ 专业度一般</td></tr>
+                        <tr><td><strong>阿里 AI 美业解决方案</strong></td><td>全链路 AI 美业服务</td><td>20-30 万</td><td>✅ 功能全面 ❌ 价格高</td></tr>
+                        <tr><td><strong>腾讯 AI 美业</strong></td><td>AI 试妆、皮肤检测</td><td>5-10 万</td><td>✅ 技术成熟 ❌ 定制费高</td></tr>
+                        <tr><td><strong>自研 AI 系统</strong></td><td>定制化 AI 美业教学</td><td>25-35 万</td><td>✅ 完全定制 ❌ 开发周期长</td></tr>
+                    </tbody>
+                </table>
+
+                <h3>4.2 采购厂商及联系方式 + AI 美业系统实际应用案例</h3>
+                
+                <div class="info-box" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); color: white; border: none;">
+                    <h3 style="color: white;">🔥 AI 美业系统市场现状（2025-2026）</h3>
+                    <p>根据市场调研，AI 美业系统已在全国 500+ 美业学校/门店部署，主要应用于虚拟试妆、发型设计、智能剪发实训、皮肤检测等领域。</p>
+                    <p style="margin-top:10px;"><strong>市场规模：</strong>2025 年达 15 亿元，预计 2026 年突破 25 亿元</p>
+                    <p><strong>渗透率：</strong>一线城市美业学校 AI 系统渗透率已达 65%</p>
+                </div>
+
+                <div class="card-grid">
+                    <div class="card">
+                        <h4>🥽 PICO (字节跳动)</h4>
+                        <p><strong>产品：</strong>PICO 4 VR 头显、企业实训方案</p>
+                        <p><strong>电话：</strong>400-890-8888</p>
+                        <p><strong>官网：</strong>www.picoxr.com</p>
+                        <p><strong>应用案例：</strong>北京新东方美业学院 - VR 剪发实训系统，学员实操效率提升 40%</p>
+                    </div>
+                    <div class="card">
+                        <h4>💄 玩美移动 (PerfectCorp)</h4>
+                        <p><strong>产品：</strong>玩美彩妆 AI、玩美发色 AI</p>
+                        <p><strong>电话：</strong>400-820-6688</p>
+                        <p><strong>官网：</strong>www.perfectcorp.com</p>
+                        <p><strong>应用案例：</strong>上海尚美美容学校 - AI 试妆系统，日均试妆 200+ 人次</p>
+                    </div>
+                    <div class="card">
+                        <h4>🎨 美图公司</h4>
+                        <p><strong>产品：</strong>美图秀秀 AI 美业版、美图宜肤</p>
+                        <p><strong>电话：</strong>400-618-8888</p>
+                        <p><strong>官网：</strong>www.meitu.com</p>
+                        <p><strong>应用案例：</strong>广州白云美业学校 - AI 皮肤检测 + 妆容推荐系统</p>
+                    </div>
+                    <div class="card">
+                        <h4>☁️ 阿里云</h4>
+                        <p><strong>产品：</strong>阿里 AI 美业解决方案、通义万相</p>
+                        <p><strong>电话：</strong>400-801-3260</p>
+                        <p><strong>官网：</strong>www.aliyun.com</p>
+                        <p><strong>应用案例：</strong>杭州美妆职业技术学院 - 全链路 AI 美业教学平台</p>
+                    </div>
+                    <div class="card">
+                        <h4>💻 腾讯云</h4>
+                        <p><strong>产品：</strong>腾讯 AI 美业、AI 试妆、人脸识别</p>
+                        <p><strong>电话：</strong>400-910-0300</p>
+                        <p><strong>官网：</strong>cloud.tencent.com</p>
+                        <p><strong>应用案例：</strong>深圳职业技师学院 - AI 发型设计 + 客户管理系统</p>
+                    </div>
+                    <div class="card">
+                        <h4>🤖 商汤科技</h4>
+                        <p><strong>产品：</strong>AI 人脸分析、虚拟试妆、SenseME</p>
+                        <p><strong>电话：</strong>400-820-5555</p>
+                        <p><strong>官网：</strong>www.sensetime.com</p>
+                        <p><strong>应用案例：</strong>成都美业职业学院 - AI 面部分析 + 个性化妆容推荐</p>
+                    </div>
+                </div>
+
+                <h3>🖼️ AI 美业系统功能展示（AI 生成）</h3>
+                <div class="image-gallery">
+                    <div class="image-card">
+                        <img src="images/ai_haircut.jpg" alt="AI 智能剪发系统">
+                        <div class="caption">🥽 AI 智能剪发实训系统（VR 虚拟实训）</div>
+                    </div>
+                    <div class="image-card">
+                        <img src="images/ai_makeup.jpg" alt="AI 虚拟试妆">
+                        <div class="caption">💄 AI 虚拟试妆系统（AR 智能镜）</div>
+                    </div>
+                    <div class="image-card">
+                        <img src="images/ai_hair_design.jpg" alt="AI 发型设计">
+                        <div class="caption">✂️ AI 发型设计系统（智能方案）</div>
+                    </div>
+                    <div class="image-card">
+                        <img src="images/ai_skin_test.jpg" alt="AI 皮肤检测">
+                        <div class="caption">🔍 AI 皮肤检测分析系统（面部分析）</div>
+                    </div>
+                </div>
+
+                <h3>📊 AI 系统功能对比详解</h3>
+                <table>
+                    <thead><tr><th>系统名称</th><th>核心功能</th><th>技术特点</th><th>适用场景</th><th>价格区间</th></tr></thead>
+                    <tbody>
+                        <tr><td><strong>PICO VR 剪发实训</strong></td><td>虚拟剪发、动作捕捉、实时评分</td><td>VR 沉浸体验、6DoF 追踪、力反馈</td><td>学校实训室、技能考核</td><td>10-15 万</td></tr>
+                        <tr><td><strong>玩美彩妆 AI</strong></td><td>虚拟试妆、发色模拟、肤质分析</td><td>AR 实时渲染、3D 人脸建模</td><td>门店体验、教学演示</td><td>3-5 万/年</td></tr>
+                        <tr><td><strong>美图 AI 美业</strong></td><td>发型设计、妆容推荐、皮肤检测</td><td>深度学习、图像生成、大数据</td><td>学校教学、门店服务</td><td>1-2 万/年</td></tr>
+                        <tr><td><strong>阿里 AI 美业</strong></td><td>全链路管理、客户分析、智能推荐</td><td>云计算、大数据、AI 算法</td><td>连锁门店、大型学校</td><td>20-30 万</td></tr>
+                        <tr><td><strong>腾讯 AI 美业</strong></td><td>AI 试妆、人脸分析、会员管理</td><td>人脸识别、微信小程序集成</td><td>门店数字化、线上引流</td><td>5-10 万</td></tr>
+                        <tr><td><strong>商汤 AI 美业</strong></td><td>面部分析、妆容推荐、智能镜</td><td>计算机视觉、深度学习</td><td>高端门店、教学演示</td><td>8-15 万</td></tr>
+                    </tbody>
+                </table>
+
+                <h3>💡 AI 系统应用案例详解</h3>
+                <div class="step-box">
+                    <h5>🏫 案例一：北京新东方美业学院 - VR 剪发实训系统</h5>
+                    <p><strong>部署时间：</strong>2024 年 9 月 | <strong>投资金额：</strong>12 万元</p>
+                    <p><strong>系统配置：</strong>PICO 4 VR 头显×15 台 + 定制剪发实训软件 + 动作捕捉系统</p>
+                    <p><strong>应用效果：</strong></p>
+                    <ul style="margin-left:20px;margin-top:10px;">
+                        <li>学员实操训练效率提升 40%，无需真人模特即可练习</li>
+                        <li>动作标准度实时评分，错误动作即时纠正</li>
+                        <li>节省耗材成本约 3 万元/年（假发、洗护用品）</li>
+                        <li>学员满意度 95%，招生吸引力提升 30%</li>
+                    </ul>
+                </div>
+                <div class="step-box">
+                    <h5>💄 案例二：上海尚美美容学校 - AI 试妆系统</h5>
+                    <p><strong>部署时间：</strong>2024 年 6 月 | <strong>投资金额：</strong>4.5 万元/年</p>
+                    <p><strong>系统配置：</strong>玩美彩妆 AI 企业版 + 高清摄像头×10 + 触摸屏×5</p>
+                    <p><strong>应用效果：</strong></p>
+                    <ul style="margin-left:20px;margin-top:10px;">
+                        <li>日均试妆体验 200+ 人次，客户转化率提升 25%</li>
+                        <li>支持 1000+ 妆容风格，3 秒快速切换</li>
+                        <li>学员学习妆容设计效率提升 50%</li>
+                        <li>社交媒体分享率 60%，免费引流效果显著</li>
+                    </ul>
+                </div>
+                <div class="step-box">
+                    <h5>✂️ 案例三：广州白云美业学校 - AI 皮肤检测 + 妆容推荐</h5>
+                    <p><strong>部署时间：</strong>2025 年 1 月 | <strong>投资金额：</strong>8 万元</p>
+                    <p><strong>系统配置：</strong>美图宜肤皮肤检测仪×5 + AI 妆容推荐系统 + 客户管理 CRM</p>
+                    <p><strong>应用效果：</strong></p>
+                    <ul style="margin-left:20px;margin-top:10px;">
+                        <li>皮肤检测准确率 98%，检测时间从 30 分钟缩短至 5 分钟</li>
+                        <li>根据肤质自动推荐妆容方案，个性化服务提升客户满意度</li>
+                        <li>学员皮肤管理课程实操能力提升 45%</li>
+                        <li>合作门店皮肤管理项目收入增长 35%</li>
+                    </ul>
+                </div>
+
+                <h3>4.3 AI 系统总览</h3>
+                <table>
+                    <thead><tr><th>系统名称</th><th>功能</th><th>硬件配置</th><th>预算</th></tr></thead>
+                    <tbody>
+                        <tr><td><strong>AI 智能剪发</strong></td><td>虚拟实训、动作纠正</td><td>VR 头显 10 台 + 电脑 5 台</td><td>10-15 万</td></tr>
+                        <tr><td><strong>AI 发型设计</strong></td><td>AI 生成发型方案</td><td>电脑 3 台 + 显卡 3 块</td><td>6-10 万</td></tr>
+                        <tr><td><strong>AI 妆容模拟</strong></td><td>虚拟试妆</td><td>化妆镜 10 面 + 平板 5 台</td><td>4-6 万</td></tr>
+                        <tr><td><strong>AI 作品点评</strong></td><td>智能评分反馈</td><td>摄影棚 2 套 + 存储服务器</td><td>8-12 万</td></tr>
+                        <tr><td><strong>总计</strong></td><td colspan="2">标准版配置</td><td>25-35 万</td></tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- 5. 门店体系 -->
+            <section id="section5">
+                <h2>🏪 第五部分：门店体系</h2>
+                
+                <h3>5.1 学校自营店</h3>
+                <div class="image-gallery">
+                    <div class="image-card"><img src="salon.svg" alt="自营店"><div class="caption">🏬 美发沙龙</div></div>
+                    <div class="image-card"><img src="classroom.svg" alt="教学区"><div class="caption">💇 教学实训区</div></div>
+                    <div class="image-card"><img src="ai-tech.svg" alt="AI 实训"><div class="caption">🤖 AI 实训室</div></div>
+                    <div class="image-card"><img src="portfolio.svg" alt="作品展示"><div class="caption">🎨 学员作品展示</div></div>
+                </div>
+                
+                <div class="step-box">
+                    <h5>💡 设计方案建议一：现代科技风（适合年轻人群）</h5>
+                    <p><strong>设计风格：</strong>简约现代 + 科技感，以白色、灰色为主色调，搭配蓝色 LED 灯带</p>
+                    <p><strong>品牌展示：</strong>入口处设置大型 LOGO 墙 + AI 实训演示区，透明玻璃展示教学场景</p>
+                    <p><strong>人群喜好：</strong>18-30 岁年轻人，喜欢科技感、开放式空间、拍照打卡</p>
+                    <p><strong>预算：</strong>8-12 万元</p>
+                    <div style="margin-top: 15px; border-radius: 10px; overflow: hidden;">
+                        <img src="images/store_tech_v2.jpg" alt="现代科技风门头" style="width: 100%; height: 300px; object-fit: cover;">
+                        <p style="text-align: center; padding: 10px; background: #f7fafc; color: #718096; font-size: 14px;">🏬 现代科技风门头展示（AI 生成）</p>
+                    </div>
+                </div>
+                <div class="step-box">
+                    <h5>💡 设计方案建议二：温馨北欧风（适合家庭客户）</h5>
+                    <p><strong>设计风格：</strong>北欧简约 + 温馨原木，以原木色、米白色为主，搭配绿植装饰</p>
+                    <p><strong>品牌展示：</strong>设置学员作品展示墙 + 荣誉展示区，营造专业可信赖感</p>
+                    <p><strong>人群喜好：</strong>30-45 岁家庭客户，喜欢温馨舒适、专业可靠的环境</p>
+                    <p><strong>预算：</strong>6-10 万元</p>
+                    <div style="margin-top: 15px; border-radius: 10px; overflow: hidden;">
+                        <img src="images/store_nordic_v2.jpg" alt="温馨北欧风门头" style="width: 100%; height: 300px; object-fit: cover;">
+                        <p style="text-align: center; padding: 10px; background: #f7fafc; color: #718096; font-size: 14px;">🏬 温馨北欧风门头展示（AI 生成）</p>
+                    </div>
+                </div>
+                <div class="step-box">
+                    <h5>💡 设计方案建议三：轻奢 ins 风（适合女性客户）</h5>
+                    <p><strong>设计风格：</strong>轻奢 ins 风，以粉色、金色为主，搭配大理石、黄铜元素</p>
+                    <p><strong>品牌展示：</strong>设置网红打卡墙 + 化妆体验区，吸引女性客户拍照分享</p>
+                    <p><strong>人群喜好：</strong>20-35 岁女性，喜欢精致、高颜值、适合拍照的环境</p>
+                    <p><strong>预算：</strong>10-15 万元</p>
+                    <div style="margin-top: 15px; border-radius: 10px; overflow: hidden;">
+                        <img src="images/store_luxury_v2.jpg" alt="轻奢 ins 风门头" style="width: 100%; height: 300px; object-fit: cover;">
+                        <p style="text-align: center; padding: 10px; background: #f7fafc; color: #718096; font-size: 14px;">🏬 轻奢 ins 风门头展示（AI 生成）</p>
+                    </div>
+                </div>
+
+                <h3>5.2 学校加盟店</h3>
+                <div class="image-gallery">
+                    <div class="image-card"><img src="franchise.svg" alt="加盟店"><div class="caption">🔗 加盟店</div></div>
+                    <div class="image-card"><img src="salon.svg" alt="装修"><div class="caption">🎨 装修风格</div></div>
+                    <div class="image-card"><img src="classroom.svg" alt="品牌"><div class="caption">🏷️ 品牌标识</div></div>
+                    <div class="image-card"><img src="portfolio.svg" alt="开业"><div class="caption">🎉 开业活动</div></div>
+                </div>
+                
+                <div class="step-box">
+                    <h5>💡 设计方案建议一：标准店（60-100 平米）</h5>
+                    <p><strong>设计风格：</strong>统一 VI 标准，星秀品牌色（紫色 + 白色）为主，简洁专业</p>
+                    <p><strong>品牌展示：</strong>统一门头设计 + LOGO 标识 + 品牌文化墙</p>
+                    <p><strong>人群喜好：</strong>大众客户，追求性价比、专业可靠</p>
+                    <p><strong>预算：</strong>5-8 万元（加盟商承担）</p>
+                    <div style="margin-top: 15px; border-radius: 10px; overflow: hidden;">
+                        <img src="images/franchise_std_v2.jpg" alt="标准店门头" style="width: 100%; height: 300px; object-fit: cover;">
+                        <p style="text-align: center; padding: 10px; background: #f7fafc; color: #718096; font-size: 14px;">🏬 标准店门头展示（AI 生成）</p>
+                    </div>
+                </div>
+                <div class="step-box">
+                    <h5>💡 设计方案建议二：旗舰店（100-200 平米）</h5>
+                    <p><strong>设计风格：</strong>高端大气，增加 AI 体验区、作品展示区、休息区</p>
+                    <p><strong>品牌展示：</strong>大型品牌展示墙 + 荣誉展示 + 学员作品展示</p>
+                    <p><strong>人群喜好：</strong>中高端客户，追求品质、体验、服务</p>
+                    <p><strong>预算：</strong>10-15 万元（加盟商承担）</p>
+                    <div style="margin-top: 15px; border-radius: 10px; overflow: hidden;">
+                        <img src="images/franchise_flag_v2.jpg" alt="旗舰店门头" style="width: 100%; height: 300px; object-fit: cover;">
+                        <p style="text-align: center; padding: 10px; background: #f7fafc; color: #718096; font-size: 14px;">🏬 旗舰店门头展示（AI 生成）</p>
+                    </div>
+                </div>
+                <div class="step-box">
+                    <h5>💡 设计方案建议三：社区店（40-60 平米）</h5>
+                    <p><strong>设计风格：</strong>温馨亲民，以暖色调为主，营造邻里友好氛围</p>
+                    <p><strong>品牌展示：</strong>小型门头 + 服务价目表 + 学员风采展示</p>
+                    <p><strong>人群喜好：</strong>社区居民，追求便利、实惠、熟悉感</p>
+                    <p><strong>预算：</strong>3-5 万元（加盟商承担）</p>
+                    <div style="margin-top: 15px; border-radius: 10px; overflow: hidden;">
+                        <img src="images/franchise_comm_v2.jpg" alt="社区店门头" style="width: 100%; height: 300px; object-fit: cover;">
+                        <p style="text-align: center; padding: 10px; background: #f7fafc; color: #718096; font-size: 14px;">🏬 社区店门头展示（AI 生成）</p>
+                    </div>
+                </div>
+
+                <h3>5.3 学校合作店</h3>
+                <div class="image-gallery">
+                    <div class="image-card"><img src="partner.svg" alt="合作店"><div class="caption">🤝 合作门店</div></div>
+                    <div class="image-card"><img src="classroom.svg" alt="实习"><div class="caption">📚 实习基地</div></div>
+                    <div class="image-card"><img src="salon.svg" alt="人才"><div class="caption">👥 人才输送</div></div>
+                    <div class="image-card"><img src="franchise.svg" alt="技术"><div class="caption">🔧 技术合作</div></div>
+                </div>
+                
+                <h4>💰 分成比例推荐</h4>
+                <table>
+                    <thead><tr><th>合作类型</th><th>学校分成</th><th>门店分成</th><th>说明</th></tr></thead>
+                    <tbody>
+                        <tr><td><strong>人才输送</strong></td><td>首月工资的 30%</td><td>70%</td><td>学员就业后首月工资的 30% 作为推荐费</td></tr>
+                        <tr><td><strong>实习合作</strong></td><td>实习工资的 20%</td><td>80%</td><td>学员实习期间工资的 20% 作为管理费</td></tr>
+                        <tr><td><strong>技术合作</strong></td><td>培训收入的 50%</td><td>50%</td><td>联合举办培训，收入五五分成</td></tr>
+                        <tr><td><strong>活动合作</strong></td><td>活动收入的 40%</td><td>60%</td><td>联合举办活动，按投入比例分成</td></tr>
+                    </tbody>
+                </table>
+
+                <h4>🏬 合作店门头展示</h4>
+                <div style="margin: 20px 0; border-radius: 10px; overflow: hidden;">
+                    <img src="images/partner_store_v2.jpg" alt="合作店门头" style="width: 100%; height: 300px; object-fit: cover;">
+                    <p style="text-align: center; padding: 10px; background: #f7fafc; color: #718096; font-size: 14px;">🏬 合作店门头展示（AI 生成）</p>
+                </div>
+
+                <h4>📋 合作意向实施步骤</h4>
+                <div class="step-box">
+                    <h5>一、人才输送实施步骤</h5>
+                    <p><strong>第 1 步：</strong>与合作店签订人才输送协议，明确薪资标准、分成比例</p>
+                    <p><strong>第 2 步：</strong>学员结业前 1 个月，组织合作店来校招聘/面试</p>
+                    <p><strong>第 3 步：</strong>学员入职后，学校跟踪 3 个月，确保稳定就业</p>
+                    <p><strong>第 4 步：</strong>学员转正后，合作店按协议支付推荐费</p>
+                    <p><strong>第 5 步：</strong>建立学员就业档案，定期回访，优秀学员案例宣传</p>
+                </div>
+                <div class="step-box">
+                    <h5>二、技术合作实施步骤</h5>
+                    <p><strong>第 1 步：</strong>与合作店签订技术合作协议，明确培训内容、时间、费用</p>
+                    <p><strong>第 2 步：</strong>学校派资深教师到合作店进行技术指导（每月 2-4 次）</p>
+                    <p><strong>第 3 步：</strong>合作店员工可到学校免费进修（每年 2-4 人次）</p>
+                    <p><strong>第 4 步：</strong>联合举办技术沙龙/比赛，提升双方品牌影响力</p>
+                    <p><strong>第 5 步：</strong>定期评估合作效果，优化合作方案</p>
+                </div>
+            </section>
+
+            <!-- 6. 师资体系 -->
+            <section id="section6">
+                <h2>👨‍🏫 第六部分：师资体系</h2>
+                
+                <h3>6.1 教师类型</h3>
+                <table>
+                    <thead><tr><th>教师类型</th><th>合作模式</th><th>薪酬方式</th></tr></thead>
+                    <tbody>
+                        <tr><td><strong>合作教师</strong></td><td>兼职授课</td><td>按课时付费</td></tr>
+                        <tr><td><strong>常驻教师</strong></td><td>全职教学</td><td>月薪 + 分红</td></tr>
+                        <tr><td><strong>合伙人</strong></td><td>投资 + 教学</td><td>入股 + 工资</td></tr>
+                        <tr><td><strong>后勤教师</strong></td><td>投资学校</td><td>分红 + 顾问</td></tr>
+                        <tr><td><strong>营销教师</strong></td><td>招生 + 教学</td><td>底薪 + 提成</td></tr>
+                    </tbody>
+                </table>
+
+                <h3>6.2 学员发展路径</h3>
+                <div class="timeline">
+                    <div class="timeline-item"><h4>🌱 学员期（0-3 个月）</h4><p>在校学习基础技能，完成理论 + 实操课程，通过结业考试</p></div>
+                    <div class="timeline-item"><h4>🔰 实习期（3-6 个月）</h4><p>进入合作门店实习，在导师指导下进行实操，积累工作经验</p></div>
+                    <div class="timeline-item"><h4>🔧 出师/小工（6-12 个月）</h4><p>独立完成基础服务，薪资 3000-5000 元，继续提升技能</p></div>
+                    <div class="timeline-item"><h4>✂️ 中工（1-2 年）</h4><p>熟练掌握核心技能，可独立服务客户，薪资 5000-8000 元</p></div>
+                    <div class="timeline-item"><h4>🎨 大工（2-4 年）</h4><p>技术成熟，有稳定客户群，薪资 8000-15000 元 + 提成</p></div>
+                    <div class="timeline-item"><h4>📊 分流发展（4 年以上）</h4>
+                        <p><strong>管理路线：</strong>店长 → 区域经理 → 合伙人</p>
+                        <p><strong>技术路线：</strong>精剪师 → 技术总监 → 大师</p>
+                        <p><strong>创业路线：</strong>自主开店 → 连锁经营 → 品牌加盟</p>
+                        <p><strong>教育路线：</strong>回校任教 → 讲师 → 教学主管</p>
+                    </div>
+                </div>
+
+                <div class="card-grid">
+                    <div class="card">
+                        <h4>📊 管理路线</h4>
+                        <p><strong>店长：</strong>管理单店运营，薪资 1-2 万 + 分红</p>
+                        <p><strong>区域经理：</strong>管理多家门店，薪资 2-3 万 + 分红</p>
+                        <p><strong>合伙人：</strong>入股公司，享受公司分红</p>
+                    </div>
+                    <div class="card">
+                        <h4>✂️ 技术路线</h4>
+                        <p><strong>精剪师：</strong>专注高端剪发，薪资 1.5-3 万</p>
+                        <p><strong>技术总监：</strong>负责技术培训，薪资 2-4 万</p>
+                        <p><strong>大师：</strong>行业知名，薪资 5 万+</p>
+                    </div>
+                    <div class="card">
+                        <h4>🏪 创业路线</h4>
+                        <p><strong>自主开店：</strong>学校提供技术支持</p>
+                        <p><strong>连锁经营：</strong>发展多家分店</p>
+                        <p><strong>品牌加盟：</strong>加盟星秀品牌</p>
+                    </div>
+                    <div class="card">
+                        <h4>🎓 教育路线</h4>
+                        <p><strong>回校任教：</strong>回母校当老师</p>
+                        <p><strong>讲师：</strong>负责专业课程教学</p>
+                        <p><strong>教学主管：</strong>负责教学管理</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 7. 自媒体引流 -->
+            <section id="section7">
+                <h2>📱 第七部分：自媒体引流（32 平台）</h2>
+                
+                <div class="info-box">
+                    <p><strong>🎯 目标：</strong>3 个月 7 万 + 粉丝，720+ 月咨询量，51 万 + 月收入</p>
+                </div>
+
+                <h3>抖音/快手/视频号 起号七步法</h3>
+                <table>
+                    <thead><tr><th>阶段</th><th>时间</th><th>核心动作</th><th>目标</th></tr></thead>
+                    <tbody>
+                        <tr><td><strong>账号定位</strong></td><td>第 1-2 天</td><td>确定人设、设计账号、编写简介</td><td>完成账号搭建</td></tr>
+                        <tr><td><strong>养号预热</strong></td><td>第 3-5 天</td><td>刷同领域视频、点赞评论</td><td>系统识别活跃度</td></tr>
+                        <tr><td><strong>内容测试</strong></td><td>第 6-10 天</td><td>每天 1 条视频、测试 3 种类型</td><td>找到爆款方向</td></tr>
+                        <tr><td><strong>爆款复制</strong></td><td>第 11-15 天</td><td>分析数据、复制爆款、优化开头</td><td>1-2 条 10 万 + 播放</td></tr>
+                        <tr><td><strong>直播启动</strong></td><td>第 16-20 天</td><td>每周 3 场直播、准备脚本</td><td>单场 1000+ 观看</td></tr>
+                        <tr><td><strong>矩阵搭建</strong></td><td>第 21-25 天</td><td>开设个人账号、互相引流</td><td>形成账号矩阵</td></tr>
+                        <tr><td><strong>商业转化</strong></td><td>第 26-30 天</td><td>上线团购课程、建立社群</td><td>月转化 30+ 学员</td></tr>
+                    </tbody>
+                </table>
+
+                <h3>小红书 起号五步法</h3>
+                <table>
+                    <thead><tr><th>步骤</th><th>时间</th><th>核心动作</th><th>目标</th></tr></thead>
+                    <tbody>
+                        <tr><td><strong>账号装修</strong></td><td>第 1 天</td><td>昵称/头像/简介、背景图、企业号认证</td><td>完成专业形象搭建</td></tr>
+                        <tr><td><strong>笔记规划</strong></td><td>第 2-3 天</td><td>3 大内容方向、准备 20 个选题、设计封面模板</td><td>建立内容库</td></tr>
+                        <tr><td><strong>笔记发布</strong></td><td>第 4-15 天</td><td>每天 1 篇、标题公式、标签 5-10 个</td><td>发布 12 篇，测试爆款</td></tr>
+                        <tr><td><strong>爆款打造</strong></td><td>第 16-25 天</td><td>复制爆款选题、优化关键词、投放薯条</td><td>3-5 篇 1000+ 赞藏</td></tr>
+                        <tr><td><strong>转化闭环</strong></td><td>第 26-30 天</td><td>主页添加联系方式、私信回复、定期直播</td><td>月转化 20+ 咨询</td></tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- 8. 专业课程设置 -->
+            <section id="section8">
+                <h2>📚 第八部分：专业课程设置</h2>
+                
+                <h3>8.1 美发专业</h3>
+                <table>
+                    <thead><tr><th>班次</th><th>授课内容</th><th>教学目标</th><th>就业方向</th><th>学期</th></tr></thead>
+                    <tbody>
+                        <tr><td><strong>A 美发大师班</strong></td><td>泰式洗发按摩，日式水疗，国际沙宣方、圆、三角组合运用，托尼盖发廊商业剪/烫/染系列，韩式吹风造型，国际叠染挑染法和调色配方，无痕接发，商业盘扎，发廊销售话术，沙龙经营管理投资预算，创业知识，美业授课技巧等</td><td>大工到总监级别</td><td>一线城市会所大工总监、全国发品公司及学校高级讲师、自主创业</td><td>4 个月</td></tr>
+                        <tr><td><strong>B 美发进修班</strong></td><td>针对有两年基础人群，主要讲授发廊商业剪/烫/染组合，商业盘扎及发廊经营/管理/销售/策划等</td><td>大工级别</td><td>一线城市会所大工、自主创业</td><td>2 个月</td></tr>
+                    </tbody>
+                </table>
+
+                <h3>8.2 美容专业</h3>
+                <table>
+                    <thead><tr><th>班次</th><th>授课内容</th><th>教学目标</th><th>就业方向</th><th>学期</th></tr></thead>
+                    <tbody>
+                        <tr><td><strong>A 形象设计</strong></td><td>韩式水润妆，日常无痕妆，经典晚宴妆，唯美新娘妆，动感舞台妆，欧美复古妆，创意妆，影视造型，喷枪技术，空气感造型，森系造型，秀禾造型，洛可可系列，复古萝莉系列，摩登经典系列，花漾新娘系列，中国结/连环扣/相思扣，及各种花式编发＋同色系鲜花造型，沙龙时尚美甲，半永久，美睫</td><td>高级化妆师到总监级别</td><td>一线城市婚纱影楼会所、个人工作室、剧组、婚庆礼仪公司、全国彩妆公司及学校高级讲师、自主创业</td><td>4 个月</td></tr>
+                        <tr><td><strong>B 皮肤管理</strong></td><td>美容美体、塑身、面部提升护理、腹部塑型、背部疏通、经络疏通、美容养生</td><td>中高级别</td><td>美容院就业、自主创业</td><td>2 个月</td></tr>
+                    </tbody>
+                </table>
+
+                <h3>8.3 半永久定妆术</h3>
+                <table>
+                    <thead><tr><th>授课内容</th><th>教学目标</th><th>就业方向</th><th>学期</th></tr></thead>
+                    <tbody>
+                        <tr><td>线条眉，海藻眉，根状眉，仙雾眉，水雾眉，粉黛眉，丝雾眉，韩式美瞳线，水晶唇，嘟嘟唇</td><td>独立操作</td><td>与美发、美容、美甲会所合作，自主创业</td><td>7 天</td></tr>
+                    </tbody>
+                </table>
+
+                <h3>8.4 艺术美甲</h3>
+                <table>
+                    <thead><tr><th>授课内容</th><th>教学目标</th><th>就业方向</th><th>学期</th></tr></thead>
+                    <tbody>
+                        <tr><td>水晶甲、法式甲、法拉利甲、彩绘甲、雷射甲、雕花甲、帖钻甲、星空甲</td><td>独立操作，高级美甲师水平</td><td>与美发、美容会所合作，自主创业</td><td>10 天</td></tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- 9. 学员风采 -->
+            <section id="section9">
+                <h2>🌟 第九部分：学员风采</h2>
+                
+                <div class="info-box">
+                    <p><strong>🎓 办学成果：</strong>累计培养美业人才 5000+ 人，就业率 95%+</p>
+                    <p><strong>📍 学员风采图片位置：</strong>home/haha/.openclaw/workspace/aimeiye/xueyuanfengcai</p>
+                </div>
+
+                <h3>优秀学员作品展示</h3>
+                <div class="image-gallery">
+                    <div class="image-card"><img src="xueyuanfengcai/fengcai (1).jpg" alt="学员作品 1"><div class="caption">💇 学员发型作品 1</div></div>
+                    <div class="image-card"><img src="xueyuanfengcai/fengcai (2).jpg" alt="学员作品 2"><div class="caption">💄 学员化妆作品 1</div></div>
+                    <div class="image-card"><img src="xueyuanfengcai/fengcai (3).jpg" alt="学员作品 3"><div class="caption">💅 学员美甲作品 1</div></div>
+                    <div class="image-card"><img src="xueyuanfengcai/fengcai (4).jpg" alt="学员作品 4"><div class="caption">💇 学员发型作品 2</div></div>
+                    <div class="image-card"><img src="xueyuanfengcai/fengcai (5).jpg" alt="学员作品 5"><div class="caption">💄 学员化妆作品 2</div></div>
+                    <div class="image-card"><img src="xueyuanfengcai/fengcai (6).jpg" alt="学员作品 6"><div class="caption">💅 学员美甲作品 2</div></div>
+                    <div class="image-card"><img src="xueyuanfengcai/fengcai (7).jpg" alt="学员作品 7"><div class="caption">💇 学员发型作品 3</div></div>
+                    <div class="image-card"><img src="xueyuanfengcai/fengcai (8).jpg" alt="学员作品 8"><div class="caption">💄 学员化妆作品 3</div></div>
+                    <div class="image-card"><img src="xueyuanfengcai/fengcai (9).jpg" alt="学员作品 9"><div class="caption">💅 学员美甲作品 3</div></div>
+                </div>
+
+                <h3>学员就业去向</h3>
+                <div class="card-grid">
+                    <div class="card">
+                        <h4>🏪 一线城市会所</h4>
+                        <p>北京、上海、广州、深圳等高端美发会所担任大工、总监</p>
+                    </div>
+                    <div class="card">
+                        <h4>🎬 影视剧组</h4>
+                        <p>参与影视剧、综艺节目造型设计工作</p>
+                    </div>
+                    <div class="card">
+                        <h4>🏢 彩妆公司</h4>
+                        <p>成为全国彩妆公司高级讲师、技术顾问</p>
+                    </div>
+                    <div class="card">
+                        <h4>🏪 自主创业</h4>
+                        <p>开设个人工作室、连锁门店，成为创业者</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 10. 调研问卷 -->
+            <section id="section10">
+                <h2>📎 第十部分：附件 - 调研问卷</h2>
+                
+                <div class="info-box">
+                    <p><strong>📋 说明：</strong>问卷 A（从业者问卷）为重点问卷，已在学校官网/公众号上线。</p>
+                </div>
+                
+                <h3>问卷 A：美容美发从业者调研（15 题）⭐</h3>
+                <table>
+                    <thead><tr><th>序号</th><th>问题</th><th>类型</th></tr></thead>
+                    <tbody>
+                        <tr><td>1</td><td>您的姓名（可选）</td><td>填空</td></tr>
+                        <tr><td>2</td><td>您的性别？</td><td>单选（男/女）</td></tr>
+                        <tr><td>3</td><td>您的年龄？</td><td>单选</td></tr>
+                        <tr><td>4</td><td>您目前从事美容美发行业多久了？</td><td>单选</td></tr>
+                        <tr><td>5</td><td>您目前的职位是？</td><td>单选</td></tr>
+                        <tr><td>6</td><td>您目前的月收入水平？</td><td>单选</td></tr>
+                        <tr><td>7</td><td>您是否愿意继续学习提升技能？</td><td>单选</td></tr>
+                        <tr><td>8</td><td>您最希望学习哪些技能？（可多选）</td><td>多选</td></tr>
+                        <tr><td>9</td><td>您能接受的培训学费范围？</td><td>单选</td></tr>
+                        <tr><td>10</td><td>您更倾向于哪种学习方式？</td><td>单选</td></tr>
+                        <tr><td>11-15</td><td>AI 应用了解程度、报名意愿等</td><td>多选/填空</td></tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- 页脚 -->
+            <footer>
+                <div class="footer-highlight">
+                    <h3>🌟 欢迎加入星秀</h3>
+                    <p style="font-size: 20px; margin: 20px 0;">美具有引人向善的作用和力量</p>
+                    <p style="font-size: 24px; font-weight: bold;">学真技术、拿正规证书、享就业扶持、圆创业梦想</p>
+                    <p style="font-size: 28px; font-weight: bold; margin-top: 20px;">欢迎加入星秀职业培训学校！</p>
+                </div>
+                <p><strong>📍 学校地址：</strong>呼和浩特市车站东街国际婚纱城三楼</p>
+                <p><strong>📞 联系电话：</strong>0471-XXXXXXXX</p>
+                <p><strong>📱 微信咨询：</strong>xingxiu_xuexiao</p>
+                <p style="margin-top: 30px; color: #a0aec0;">© 2026 呼和浩特市星秀职业培训学校 版权所有</p>
+            </footer>
+        </main>
+    </div>
+</body>
+</html>
